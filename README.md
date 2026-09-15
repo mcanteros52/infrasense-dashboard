@@ -1,5 +1,5 @@
 # Getting Started with Create React App
-
+Repositorio para llevar un agente de conexion a equipos y mediante IA y un bot en Telegram vos recibis las alertas del agente que corre local, y levanta metricas de cpu, memoria, red y almacenamiento y el bot envia las alertas de espacio o cpu y te da opciones a responder, ejemplo 1 liberar espacio y el agente que corre en la nube ejecuta los comando y libera espacio y vos mediante un bot de telegram podes controlar tu infraestructura y estar enterado de lo que esta sucediendo, como tener un operador atento las 24 hs del dia.
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
